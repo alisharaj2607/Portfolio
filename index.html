@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alisha Raj | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;600;800&family=IBM+Plex+Mono:wght@400;500&family=Literata:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="ambient"></div>
+    <div class="cursor-glow"></div>
+    <header class="site-header">
+      <nav class="nav">
+        <div class="logo">AR</div>
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#systems">Systems</a>
+          <a href="#search">Search</a>
+          <a href="#simulator">Simulator</a>
+          <a href="#build">Build</a>
+          <a href="#impact">Impact</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <a class="btn ghost" href="Alisha_Raj_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section reveal">
+        <div class="hero-text">
+          <div class="badge">M.S. CS @ Texas A&amp;M | ex Walmart Global Tech</div>
+          <h1>Building calm, scalable systems with a craftsperson's eye.</h1>
+          <p class="lead">
+            I design software that feels effortless under pressure. My sweet spot is the moment where
+            infrastructure, performance, and product clarity meet. I iterate deeply, measure carefully,
+            and make tools feel human.
+          </p>
+          <div class="cta-row">
+            <a class="btn primary" href="#work">See the work</a>
+            <a class="btn ghost" href="#map">System map</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">Based in</span>
+              <span class="meta-value">College Station, TX</span>
+            </div>
+            <div>
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Platform, performance, cloud</span>
+            </div>
+            <div>
+              <span class="meta-label">Curiosity</span>
+              <span class="meta-value">NLP + human-centered AI</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-card profile-card tilt">
+            <img class="profile-photo" src="photo.jpg" alt="Alisha Raj">
+            <div class="profile-text">
+              <div class="panel-title">Intro</div>
+              <p>Hi, I'm Alisha. I build reliable systems where performance, clarity, and human-centered tooling work together.</p>
+            </div>
+          </div>
+          <div class="panel-card note-card tilt">
+            <div class="panel-title">Currently</div>
+            <p>Exploring cloud systems, NLP workflows, and the craft of making complex software feel simple.</p>
+            <div class="note-sign">Open to bold, high-impact problems.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section reveal">
+        <div class="section-head">
+          <h2>Signature work, system tradeoffs</h2>
+          <p>I care about the throughput, constraints, and failure modes that make systems reliable.</p>
+        </div>
+        <div class="cards">
+          <article class="card arch-node searchable tilt" data-title="GraphQL CRM at 20k+ RPS" data-keywords="graphql crm api c# performance payload developer velocity" data-body="Designed a unified GraphQL layer for Paycom's CRM, shrinking payloads by 40% and improving developer velocity.">
+            <h3>GraphQL CRM at 20k+ RPS</h3>
+            <p>Moved from N+1 REST to typed GraphQL, stabilized schema contracts, and reduced cache poisoning while keeping 20k+ RPS steady.</p>
+            <div class="card-meta">C# · EF · GraphQL · schema governance · cache hygiene</div>
+            <div class="metrics">
+              <span>40% payload reduction</span>
+              <span>20k+ RPS</span>
+              <span>Schema hardening</span>
+            </div>
+            <div class="explain" data-recruiter="A high-traffic API consolidation that improved developer velocity and cut data payloads by 40%." data-cto="Replaced CRM endpoint sprawl with a typed GraphQL layer, enforced schema discipline, and stabilized at 20k+ RPS." data-freshman="Built a single doorway to the CRM so teams could fetch data faster and with less clutter.">
+              <span>Explain like:</span>
+              <div class="explain-buttons">
+                <button data-tone="recruiter">Recruiter</button>
+                <button data-tone="cto">CTO</button>
+                <button data-tone="freshman">Freshman</button>
+              </div>
+              <p class="explain-output">Choose a lens to rewrite this project.</p>
+            </div>
+          </article>
+          <article class="card arch-node searchable tilt" data-title="Pricing performance at Walmart" data-keywords="cosmosdb kafka java performance latency k8s" data-body="Optimized CosmosDB transactions and Kafka throughput for a 4x ingestion boost while reducing throttling.">
+            <h3>Pricing performance at Walmart</h3>
+            <p>Rebalanced RU usage, introduced batching and partition tuning, and removed hotspots to lift ingestion throughput 4x.</p>
+            <div class="card-meta">Java · CosmosDB · Kafka · RU tuning · partition strategy</div>
+            <div class="metrics">
+              <span>4x ingestion speed</span>
+              <span>23% fewer DB calls</span>
+              <span>Lower throttling</span>
+            </div>
+            <div class="explain" data-recruiter="Improved database and streaming performance to make pricing data move 4x faster and more reliably." data-cto="Rebalanced CosmosDB RU usage, batched writes, and tuned Kafka partitions to sustain higher throughput." data-freshman="Made the pricing system handle more data without slowing down.">
+              <span>Explain like:</span>
+              <div class="explain-buttons">
+                <button data-tone="recruiter">Recruiter</button>
+                <button data-tone="cto">CTO</button>
+                <button data-tone="freshman">Freshman</button>
+              </div>
+              <p class="explain-output">Choose a lens to rewrite this project.</p>
+            </div>
+          </article>
+          <article class="card arch-node searchable tilt" data-title="Club recommender for 1,200+ orgs" data-keywords="nlp recommender sbert bm25 react fastapi mongodb" data-body="Built a hybrid BM25 + SBERT recommender with a full stack pipeline that cut discovery time by 80%.">
+            <h3>Club recommender for 1,200+ orgs</h3>
+            <p>Combined BM25 with SBERT, added a classification layer, and shipped a full-stack pipeline for 1,200+ orgs.</p>
+            <div class="card-meta">React · FastAPI · NLP · hybrid retrieval</div>
+            <div class="metrics">
+              <span>1,200+ orgs</span>
+              <span>80% faster discovery</span>
+              <span>Hybrid BM25 + SBERT</span>
+            </div>
+            <div class="explain" data-recruiter="Built an AI-powered recommender that helped students find orgs 80% faster." data-cto="Combined BM25 and SBERT in a full-stack pipeline to deliver relevant matches at scale." data-freshman="Made a smart search tool that finds the right club quickly.">
+              <span>Explain like:</span>
+              <div class="explain-buttons">
+                <button data-tone="recruiter">Recruiter</button>
+                <button data-tone="cto">CTO</button>
+                <button data-tone="freshman">Freshman</button>
+              </div>
+              <p class="explain-output">Choose a lens to rewrite this project.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="systems" class="section reveal">
+        <div class="section-head">
+          <h2>How I build systems</h2>
+          <p>My portfolio reads like a narrative of decisions, not just a list of features.</p>
+        </div>
+        <div class="systems">
+          <div class="system-card arch-node searchable tilt" data-title="How I think about scale" data-keywords="scale throughput capacity planning k8s kafka" data-body="Capacity planning and queueing decisions to keep throughput stable.">
+            <h3>Scale is a choreography</h3>
+            <p>I map bottlenecks early, add buffers, and tune capacity so traffic spikes become predictable instead of chaotic.</p>
+          </div>
+          <div class="system-card arch-node searchable tilt" data-title="How I think about reliability" data-keywords="reliability resiliency observability alerts canary" data-body="Ship with feedback loops and safety rails.">
+            <h3>Reliability is a feedback loop</h3>
+            <p>Canary deployments, alerts, and runbooks are part of the feature. No surprises, only signals.</p>
+          </div>
+          <div class="system-card arch-node searchable tilt" data-title="How I think about data" data-keywords="data modeling schemas graphql cosmosdb" data-body="Design schemas that make data trustable and easy to use.">
+            <h3>Data is a contract</h3>
+            <p>Typed schemas and clean APIs keep teams aligned and reduce time-to-clarity for every stakeholder.</p>
+          </div>
+          <div class="system-card arch-node searchable tilt" data-title="How I think about UX" data-keywords="ux performance clarity polish" data-body="UX is an engineering outcome.">
+            <h3>UX is an engineering outcome</h3>
+            <p>Performance budgets and careful defaults give the interface a calm, intentional feel.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="map" class="section reveal">
+        <div class="section-head">
+          <h2>System map</h2>
+          <p>A living constellation of the tech I use to shape reliable systems.</p>
+        </div>
+        <div class="map">
+          <div class="map-panel tilt">
+            <div class="map-title">Currently highlighted</div>
+            <h3 id="map-active-title">Kubernetes</h3>
+            <p id="map-active-body">Where I shape deployments, traffic rules, and resilience strategies.</p>
+            <div class="map-tags" id="map-active-tags">
+              <span>scale</span>
+              <span>reliability</span>
+              <span>automation</span>
+            </div>
+            <div class="map-caption">Tap a node to explore a new tool or platform.</div>
+          </div>
+          <div class="constellation" role="list">
+            <button class="map-node active" data-title="Kubernetes" data-body="Where I shape deployments, traffic rules, and resilience strategies." data-tags="scale,reliability,automation" style="--x:12; --y:20;">K8s</button>
+            <button class="map-node" data-title="Java" data-body="The foundation for high-throughput services and platform integrations." data-tags="backend,performance" style="--x:28; --y:8;">Java</button>
+            <button class="map-node" data-title="Kafka" data-body="Event streams for decoupled, resilient pipelines." data-tags="streaming,scale" style="--x:46; --y:22;">Kafka</button>
+            <button class="map-node" data-title="Cosmos DB" data-body="NoSQL tuning, RU optimization, and latency control." data-tags="data,performance" style="--x:18; --y:48;">Cosmos</button>
+            <button class="map-node" data-title="GraphQL" data-body="Schema-led APIs that make data access predictable." data-tags="api,contracts" style="--x:42; --y:6;">GraphQL</button>
+            <button class="map-node" data-title="Spring Boot" data-body="Service scaffolding with a focus on clean boundaries." data-tags="backend,services" style="--x:60; --y:30;">Spring</button>
+            <button class="map-node" data-title="React" data-body="Interfaces that feel calm and intentional." data-tags="frontend,ux" style="--x:78; --y:18;">React</button>
+            <button class="map-node" data-title="Python" data-body="Automation, data workflows, and ML prototyping." data-tags="ml,data" style="--x:72; --y:46;">Python</button>
+            <button class="map-node" data-title="FastAPI" data-body="Lightweight backends with speed and clarity." data-tags="api,python" style="--x:54; --y:58;">FastAPI</button>
+            <button class="map-node" data-title="MongoDB" data-body="Flexible schemas for fast iteration." data-tags="data,flexibility" style="--x:34; --y:62;">MongoDB</button>
+            <button class="map-node" data-title="TensorFlow" data-body="Modeling workflows with repeatable experiments." data-tags="ml,experiments" style="--x:86; --y:52;">TF</button>
+            <button class="map-node" data-title="Grafana" data-body="Dashboards that make systems legible." data-tags="observability,metrics" style="--x:8; --y:62;">Grafana</button>
+            <button class="map-node" data-title="Azure + GCP" data-body="Cloud deployments with cost awareness." data-tags="cloud,infra" style="--x:90; --y:32;">Cloud</button>
+            <button class="map-node" data-title="Linux" data-body="Automation, scripting, and operational control." data-tags="ops,tools" style="--x:64; --y:74;">Linux</button>
+            <button class="map-node" data-title="Selenium" data-body="Scraping and data retrieval pipelines." data-tags="automation,data" style="--x:38; --y:78;">Selenium</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-head">
+          <h2>Case studies, not projects</h2>
+          <p>Each story includes constraints, tradeoffs, and what broke along the way.</p>
+        </div>
+        <div class="case-grid">
+          <article class="case-card arch-node searchable tilt" data-title="Walmart pricing throughput" data-keywords="case study performance kafka cosmosdb throughput" data-body="Improved ingestion speed 4x by tuning Kafka partitions and CosmosDB RU usage.">
+            <h3>Pricing throughput revival</h3>
+            <ul>
+              <li><strong>Problem:</strong> ingestion lag during peak loads.</li>
+              <li><strong>Constraints:</strong> fixed RU budget, strict latency SLAs.</li>
+              <li><strong>Tradeoffs:</strong> batching writes vs. freshness.</li>
+              <li><strong>Metrics:</strong> 4x ingestion, 23% fewer DB calls.</li>
+              <li><strong>What broke:</strong> partition hotspots; solved with redistribution.</li>
+              <li><strong>Learning:</strong> measure p95 before tuning.</li>
+            </ul>
+          </article>
+          <article class="case-card arch-node searchable tilt" data-title="GraphQL CRM consolidation" data-keywords="case study graphql crm api schema" data-body="Unified CRM endpoints into GraphQL to reduce payloads and improve developer velocity.">
+            <h3>CRM API consolidation</h3>
+            <ul>
+              <li><strong>Problem:</strong> endpoint sprawl and inconsistent payloads.</li>
+              <li><strong>Constraints:</strong> 20k+ RPS, zero downtime migration.</li>
+              <li><strong>Tradeoffs:</strong> schema rigor vs. rapid iteration.</li>
+              <li><strong>Metrics:</strong> 40% payload reduction.</li>
+              <li><strong>What broke:</strong> downstream caching assumptions.</li>
+              <li><strong>Learning:</strong> ship observability with schema changes.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="search" class="section reveal">
+        <div class="section-head">
+          <h2>Semantic search over my work</h2>
+          <p>Try searching for “performance”, “GraphQL”, or “latency budget”.</p>
+        </div>
+        <div class="search">
+          <input id="search-input" type="text" placeholder="Search concepts, decisions, or tools">
+          <div id="search-results" class="search-results">
+            <p class="search-empty">Start typing to explore the archive.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="simulator" class="section reveal">
+        <div class="section-head">
+          <h2>What if traffic spikes 100x?</h2>
+          <p>A small simulator to show how I think about load, cache, and cost.</p>
+        </div>
+        <div class="simulator">
+          <div class="simulator-panel tilt">
+            <label for="traffic-slider">Requests per second</label>
+            <input id="traffic-slider" type="range" min="100" max="10000" value="1500" step="100">
+            <div class="simulator-readout">
+              <div>
+                <div class="sim-number" id="rps-value">1500</div>
+                <div class="sim-label">RPS</div>
+              </div>
+              <div>
+                <div class="sim-number" id="latency-value">140ms</div>
+                <div class="sim-label">p95 latency</div>
+              </div>
+              <div>
+                <div class="sim-number" id="cache-value">88%</div>
+                <div class="sim-label">cache hit rate</div>
+              </div>
+              <div>
+                <div class="sim-number" id="cost-value">$1.2k</div>
+                <div class="sim-label">daily infra cost</div>
+              </div>
+            </div>
+          </div>
+          <div class="simulator-notes arch-node tilt" data-title="Bottleneck shift">
+            <h3>Bottleneck shift</h3>
+            <p id="bottleneck-output">At this load, the primary bottleneck is database throttling.</p>
+            <p class="sim-tip">Tip: use batching + RU rebalancing before adding new hardware.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="impact" class="section reveal">
+        <div class="section-head">
+          <h2>Impact timeline</h2>
+          <p>From platform engineering to research labs, I like projects with real stakes.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="time">Aug 2025 - Present</div>
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-role">Teaching Assistant, Cloud Computing</div>
+                <p>Supported labs on virtualization, distributed systems, and AWS architecture.</p>
+                <div class="timeline-tags">
+                  <span>Distributed systems</span>
+                  <span>Cloud labs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time">May 2025 - Aug 2025</div>
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-role">Software Developer Intern, Paycom</div>
+                <p>Shipped a GraphQL CRM layer that reduced payload size and improved developer velocity.</p>
+                <div class="timeline-tags">
+                  <span>GraphQL</span>
+                  <span>API design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time">Jul 2022 - Jul 2024</div>
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-role">Software Engineer, Walmart Global Tech</div>
+                <p>Built authentication layers, performance improvements, and cloud migrations for Mexico e-commerce.</p>
+                <div class="timeline-tags">
+                  <span>Performance</span>
+                  <span>Kubernetes</span>
+                  <span>Cloud migration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time">May 2019 - Jan 2020</div>
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-role">Research + analytics projects</div>
+                <p>Human-bot behavior analysis on 0.6M X interactions and productivity analytics with clustering.</p>
+                <div class="timeline-tags">
+                  <span>ML research</span>
+                  <span>Behavior analysis</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="build" class="section reveal">
+        <div class="section-head">
+          <h2>How this site is built</h2>
+          <p>A transparent look at architecture, tradeoffs, and what I would improve at 10x traffic.</p>
+        </div>
+        <div class="build-grid">
+          <div class="build-card arch-node tilt" data-title="Architecture">
+            <h3>Architecture</h3>
+            <div class="build-flow">
+              <span>Client</span>
+              <span>CDN</span>
+              <span>Edge cache</span>
+              <span>Metrics</span>
+              <span>LLM demos</span>
+            </div>
+            <p>Static-first delivery with progressive enhancement and observable metrics.</p>
+          </div>
+          <div class="build-card arch-node tilt" data-title="Tradeoffs">
+            <h3>Tradeoffs</h3>
+            <ul>
+              <li>Keep JS tiny; favor CSS for motion.</li>
+              <li>Prototype LLM demos locally to avoid latency.</li>
+              <li>Use real metrics later via a lightweight API.</li>
+            </ul>
+          </div>
+          <div class="build-card arch-node tilt" data-title="At 10x traffic">
+            <h3>At 10x traffic</h3>
+            <ul>
+              <li>Add edge caching for prompt results.</li>
+              <li>Move metrics to a read-optimized store.</li>
+              <li>Introduce SLOs and synthetic checks.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section reveal">
+        <div class="section-head">
+          <h2>Lets build something precise and bold.</h2>
+          <p>If you care about systems that feel quietly powerful, we will get along.</p>
+        </div>
+        <div class="contact">
+          <a class="btn primary" href="mailto:alisharaj2607@tamu.edu">alisharaj2607@tamu.edu</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/alisha-raj-a57b36151/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>Built with care and curiosity.</div>
+      <div class="footer-links">
+        <a href="Alisha_Raj_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        <span>College Station, TX</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
